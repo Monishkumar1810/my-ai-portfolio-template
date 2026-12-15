@@ -1,0 +1,476 @@
+timestamp,service,level,status_code,response_ms,message
+2026-12-01 08:00:03,auth,INFO,200,301,Request completed
+2026-12-01 08:00:04,auth,WARN,429,386,Slow response
+2026-12-01 08:00:17,payments,INFO,200,132,Request completed
+2026-12-01 08:00:30,search,INFO,200,134,Request completed
+2026-12-01 08:00:37,search,INFO,200,228,Request completed
+2026-12-01 08:00:53,auth,INFO,200,349,Request completed
+2026-12-01 08:00:58,search,WARN,429,358,Slow response
+2026-12-01 08:01:40,payments,INFO,200,44,Request completed
+2026-12-01 08:04:07,payments,INFO,200,255,Request completed
+2026-12-01 08:05:16,auth,INFO,200,155,Request completed
+2026-12-01 08:06:16,payments,INFO,200,277,Request completed
+2026-12-01 08:09:44,search,INFO,200,279,Request completed
+2026-12-01 08:10:08,payments,INFO,200,236,Request completed
+2026-12-01 08:10:32,payments,WARN,429,79,Slow response
+2026-12-01 08:13:04,payments,INFO,200,198,Request completed
+2026-12-01 08:14:32,auth,INFO,200,351,Request completed
+2026-12-01 08:15:18,search,INFO,200,290,Request completed
+2026-12-01 08:16:21,auth,INFO,200,105,Request completed
+2026-12-01 08:16:25,auth,INFO,200,226,Request completed
+2026-12-01 08:16:30,search,WARN,429,75,Slow response
+2026-12-01 08:16:39,search,INFO,200,232,Request completed
+2026-12-01 08:17:39,search,INFO,200,251,Request completed
+2026-12-01 08:18:43,auth,INFO,200,96,Request completed
+2026-12-01 08:19:27,payments,INFO,200,344,Request completed
+2026-12-01 08:23:35,search,INFO,200,274,Request completed
+2026-12-01 08:23:55,auth,INFO,200,73,Request completed
+2026-12-01 08:26:26,search,INFO,200,221,Request completed
+2026-12-01 08:27:20,search,ERROR,500,42,Unhandled exception in request handler
+2026-12-01 08:27:50,auth,INFO,200,388,Request completed
+2026-12-01 08:28:34,auth,WARN,429,233,Slow response
+2026-12-01 08:29:17,search,WARN,429,372,Slow response
+2026-12-01 08:30:21,search,INFO,200,189,Request completed
+2026-12-01 08:30:32,auth,INFO,200,291,Request completed
+2026-12-01 08:30:43,payments,INFO,200,341,Request completed
+2026-12-01 08:32:08,payments,INFO,200,378,Request completed
+2026-12-01 08:32:16,search,WARN,429,234,Slow response
+2026-12-01 08:32:20,search,INFO,200,325,Request completed
+2026-12-01 08:32:41,payments,INFO,200,219,Request completed
+2026-12-01 08:34:37,payments,INFO,200,270,Request completed
+2026-12-01 08:36:05,payments,INFO,200,87,Request completed
+2026-12-01 08:36:17,search,INFO,200,222,Request completed
+2026-12-01 08:37:13,search,INFO,200,63,Request completed
+2026-12-01 08:37:28,search,INFO,200,221,Request completed
+2026-12-01 08:38:13,payments,INFO,200,165,Request completed
+2026-12-01 08:38:26,payments,INFO,200,169,Request completed
+2026-12-01 08:38:52,payments,WARN,429,107,Slow response
+2026-12-01 08:39:02,search,INFO,200,120,Request completed
+2026-12-01 08:40:28,auth,ERROR,500,134,Unhandled exception in request handler
+2026-12-01 08:42:21,search,INFO,200,244,Request completed
+2026-12-01 08:42:52,payments,INFO,200,48,Request completed
+2026-12-01 08:43:09,auth,INFO,200,397,Request completed
+2026-12-01 08:43:22,auth,WARN,429,99,Slow response
+2026-12-01 08:44:36,auth,INFO,200,308,Request completed
+2026-12-01 08:45:13,payments,WARN,429,136,Slow response
+2026-12-01 08:45:21,payments,INFO,200,122,Request completed
+2026-12-01 08:46:32,payments,INFO,200,104,Request completed
+2026-12-01 08:47:29,payments,INFO,200,340,Request completed
+2026-12-01 08:50:27,search,INFO,200,390,Request completed
+2026-12-01 08:50:58,search,INFO,200,72,Request completed
+2026-12-01 08:53:26,auth,INFO,200,233,Request completed
+2026-12-01 08:53:35,search,INFO,200,399,Request completed
+2026-12-01 08:55:54,auth,INFO,200,288,Request completed
+2026-12-01 08:56:23,payments,INFO,200,204,Request completed
+2026-12-01 08:57:11,auth,INFO,200,182,Request completed
+2026-12-01 09:01:07,search,INFO,200,108,Request completed
+2026-12-01 09:01:37,auth,INFO,200,339,Request completed
+2026-12-01 09:01:39,auth,INFO,200,143,Request completed
+2026-12-01 09:02:33,search,INFO,200,212,Request completed
+2026-12-01 09:02:43,auth,INFO,200,349,Request completed
+2026-12-01 09:04:06,auth,INFO,200,159,Request completed
+2026-12-01 09:06:09,auth,INFO,200,93,Request completed
+2026-12-01 09:07:03,auth,INFO,200,300,Request completed
+2026-12-01 09:08:40,search,ERROR,500,325,Unhandled exception in request handler
+2026-12-01 09:10:08,search,INFO,200,91,Request completed
+2026-12-01 09:11:00,search,INFO,200,265,Request completed
+2026-12-01 09:11:15,auth,INFO,200,321,Request completed
+2026-12-01 09:11:34,auth,INFO,200,42,Request completed
+2026-12-01 09:11:56,search,INFO,200,214,Request completed
+2026-12-01 09:12:20,payments,INFO,200,169,Request completed
+2026-12-01 09:12:59,payments,INFO,200,65,Request completed
+2026-12-01 09:13:01,search,INFO,200,200,Request completed
+2026-12-01 09:13:25,payments,INFO,200,370,Request completed
+2026-12-01 09:13:55,search,INFO,200,283,Request completed
+2026-12-01 09:14:06,auth,INFO,200,294,Request completed
+2026-12-01 09:15:13,payments,INFO,200,143,Request completed
+2026-12-01 09:15:42,search,INFO,200,278,Request completed
+2026-12-01 09:15:55,payments,INFO,200,218,Request completed
+2026-12-01 09:16:10,auth,INFO,200,94,Request completed
+2026-12-01 09:16:29,auth,INFO,200,330,Request completed
+2026-12-01 09:16:37,search,INFO,200,234,Request completed
+2026-12-01 09:16:53,auth,INFO,200,253,Request completed
+2026-12-01 09:17:12,payments,INFO,200,292,Request completed
+2026-12-01 09:19:03,payments,INFO,200,254,Request completed
+2026-12-01 09:21:09,search,INFO,200,370,Request completed
+2026-12-01 09:21:41,search,INFO,200,287,Request completed
+2026-12-01 09:22:24,search,INFO,200,75,Request completed
+2026-12-01 09:22:37,payments,INFO,200,303,Request completed
+2026-12-01 09:23:19,search,INFO,200,84,Request completed
+2026-12-01 09:24:09,payments,INFO,200,197,Request completed
+2026-12-01 09:25:58,search,INFO,200,278,Request completed
+2026-12-01 09:27:11,search,INFO,200,397,Request completed
+2026-12-01 09:30:39,payments,INFO,200,212,Request completed
+2026-12-01 09:32:02,search,INFO,200,269,Request completed
+2026-12-01 09:32:29,auth,INFO,200,141,Request completed
+2026-12-01 09:34:27,search,ERROR,500,52,Unhandled exception in request handler
+2026-12-01 09:34:59,auth,WARN,429,64,Slow response
+2026-12-01 09:35:52,auth,WARN,429,105,Slow response
+2026-12-01 09:36:10,payments,WARN,429,111,Slow response
+2026-12-01 09:36:32,payments,INFO,200,99,Request completed
+2026-12-01 09:37:17,payments,INFO,200,278,Request completed
+2026-12-01 09:37:40,search,WARN,429,162,Slow response
+2026-12-01 09:37:51,payments,INFO,200,374,Request completed
+2026-12-01 09:40:06,search,INFO,200,54,Request completed
+2026-12-01 09:41:09,auth,INFO,200,208,Request completed
+2026-12-01 09:41:18,search,INFO,200,114,Request completed
+2026-12-01 09:42:36,search,INFO,200,323,Request completed
+2026-12-01 09:44:05,auth,ERROR,500,184,Unhandled exception in request handler
+2026-12-01 09:44:46,search,WARN,429,90,Slow response
+2026-12-01 09:45:23,auth,INFO,200,53,Request completed
+2026-12-01 09:47:31,search,INFO,200,143,Request completed
+2026-12-01 09:47:33,search,INFO,200,277,Request completed
+2026-12-01 09:48:03,auth,INFO,200,54,Request completed
+2026-12-01 09:48:04,payments,INFO,200,238,Request completed
+2026-12-01 09:49:14,search,INFO,200,114,Request completed
+2026-12-01 09:49:27,payments,INFO,200,158,Request completed
+2026-12-01 09:49:54,auth,INFO,200,140,Request completed
+2026-12-01 09:52:15,auth,INFO,200,347,Request completed
+2026-12-01 09:53:12,search,WARN,429,110,Slow response
+2026-12-01 09:54:15,payments,WARN,429,146,Slow response
+2026-12-01 09:54:16,auth,INFO,200,176,Request completed
+2026-12-01 09:54:36,payments,INFO,200,297,Request completed
+2026-12-01 09:56:06,search,INFO,200,235,Request completed
+2026-12-01 09:57:12,auth,WARN,429,356,Slow response
+2026-12-01 09:57:38,payments,INFO,200,286,Request completed
+2026-12-01 09:58:36,payments,INFO,200,63,Request completed
+2026-12-01 09:59:46,search,INFO,200,140,Request completed
+2026-12-01 09:59:59,auth,ERROR,500,399,Unhandled exception in request handler
+2026-12-01 10:00:11,payments,ERROR,504,3668,DB connection timeout after 7521ms host 10.0.1.39
+2026-12-01 10:00:18,payments,ERROR,504,3509,DB connection timeout after 3477ms host 10.0.3.4
+2026-12-01 10:01:14,payments,ERROR,504,6180,DB connection timeout after 7557ms host 10.0.9.77
+2026-12-01 10:01:35,payments,ERROR,504,7545,DB connection timeout after 4103ms host 10.0.6.185
+2026-12-01 10:02:15,payments,ERROR,504,3619,DB connection timeout after 5362ms host 10.0.2.112
+2026-12-01 10:02:17,search,INFO,200,76,Request completed
+2026-12-01 10:02:30,auth,INFO,200,265,Request completed
+2026-12-01 10:03:02,payments,ERROR,504,7429,DB connection timeout after 6290ms host 10.0.5.122
+2026-12-01 10:04:02,payments,ERROR,504,3167,DB connection timeout after 7657ms host 10.0.6.178
+2026-12-01 10:04:20,search,INFO,200,331,Request completed
+2026-12-01 10:04:27,payments,ERROR,504,3583,DB connection timeout after 7269ms host 10.0.2.30
+2026-12-01 10:04:33,payments,ERROR,504,5458,DB connection timeout after 6177ms host 10.0.3.156
+2026-12-01 10:05:05,payments,ERROR,504,4353,DB connection timeout after 3767ms host 10.0.4.93
+2026-12-01 10:05:17,search,INFO,200,318,Request completed
+2026-12-01 10:05:24,payments,ERROR,504,4962,DB connection timeout after 3349ms host 10.0.1.220
+2026-12-01 10:05:30,payments,ERROR,504,4381,DB connection timeout after 7176ms host 10.0.7.213
+2026-12-01 10:05:54,payments,ERROR,504,4774,DB connection timeout after 6767ms host 10.0.9.108
+2026-12-01 10:06:16,payments,ERROR,504,7472,DB connection timeout after 5732ms host 10.0.4.29
+2026-12-01 10:06:22,payments,ERROR,504,4096,DB connection timeout after 4255ms host 10.0.9.69
+2026-12-01 10:06:25,payments,ERROR,504,5472,DB connection timeout after 7123ms host 10.0.8.139
+2026-12-01 10:06:38,payments,ERROR,504,6873,DB connection timeout after 4918ms host 10.0.6.71
+2026-12-01 10:06:39,payments,WARN,429,173,Slow response
+2026-12-01 10:06:45,payments,INFO,200,330,Request completed
+2026-12-01 10:07:13,payments,INFO,200,44,Request completed
+2026-12-01 10:07:19,search,INFO,200,88,Request completed
+2026-12-01 10:08:26,payments,ERROR,504,4466,DB connection timeout after 6959ms host 10.0.1.91
+2026-12-01 10:09:06,payments,ERROR,504,4532,DB connection timeout after 7217ms host 10.0.6.221
+2026-12-01 10:09:13,payments,INFO,200,229,Request completed
+2026-12-01 10:09:21,payments,ERROR,504,4927,DB connection timeout after 7458ms host 10.0.5.55
+2026-12-01 10:09:29,search,INFO,200,185,Request completed
+2026-12-01 10:10:19,auth,INFO,200,299,Request completed
+2026-12-01 10:10:44,payments,ERROR,504,6216,DB connection timeout after 5282ms host 10.0.4.150
+2026-12-01 10:11:01,payments,ERROR,504,4060,DB connection timeout after 4153ms host 10.0.4.197
+2026-12-01 10:11:12,payments,ERROR,504,6505,DB connection timeout after 4598ms host 10.0.7.5
+2026-12-01 10:11:23,payments,ERROR,504,4997,DB connection timeout after 5631ms host 10.0.1.154
+2026-12-01 10:11:54,payments,ERROR,504,3843,DB connection timeout after 4614ms host 10.0.6.155
+2026-12-01 10:12:02,payments,ERROR,504,7041,DB connection timeout after 7645ms host 10.0.5.52
+2026-12-01 10:12:07,payments,ERROR,504,6759,DB connection timeout after 3791ms host 10.0.8.104
+2026-12-01 10:13:31,payments,ERROR,504,6647,DB connection timeout after 3909ms host 10.0.5.198
+2026-12-01 10:13:47,payments,ERROR,504,6737,DB connection timeout after 6676ms host 10.0.3.85
+2026-12-01 10:13:59,payments,ERROR,504,4398,DB connection timeout after 5551ms host 10.0.3.212
+2026-12-01 10:14:22,payments,ERROR,504,4239,DB connection timeout after 3701ms host 10.0.3.142
+2026-12-01 10:14:47,payments,ERROR,504,3509,DB connection timeout after 3935ms host 10.0.4.235
+2026-12-01 10:15:14,search,INFO,200,310,Request completed
+2026-12-01 10:16:56,search,INFO,200,329,Request completed
+2026-12-01 10:18:20,payments,ERROR,504,3607,DB connection timeout after 6304ms host 10.0.5.24
+2026-12-01 10:18:44,search,INFO,200,321,Request completed
+2026-12-01 10:18:48,payments,ERROR,504,6803,DB connection timeout after 6006ms host 10.0.8.122
+2026-12-01 10:19:07,payments,INFO,200,69,Request completed
+2026-12-01 10:19:15,payments,ERROR,504,5972,DB connection timeout after 7204ms host 10.0.5.134
+2026-12-01 10:19:37,auth,INFO,200,363,Request completed
+2026-12-01 10:19:50,payments,WARN,429,111,Slow response
+2026-12-01 10:20:44,payments,ERROR,504,5132,DB connection timeout after 7660ms host 10.0.9.240
+2026-12-01 10:21:51,search,INFO,200,152,Request completed
+2026-12-01 10:21:53,payments,ERROR,504,3074,DB connection timeout after 3692ms host 10.0.3.11
+2026-12-01 10:22:10,payments,ERROR,504,7131,DB connection timeout after 5512ms host 10.0.2.119
+2026-12-01 10:22:16,payments,ERROR,504,6397,DB connection timeout after 5798ms host 10.0.7.239
+2026-12-01 10:22:22,payments,INFO,200,64,Request completed
+2026-12-01 10:22:34,payments,ERROR,504,5810,DB connection timeout after 6662ms host 10.0.9.231
+2026-12-01 10:22:48,payments,ERROR,504,6692,DB connection timeout after 4227ms host 10.0.6.208
+2026-12-01 10:23:13,payments,ERROR,504,5787,DB connection timeout after 4918ms host 10.0.4.197
+2026-12-01 10:23:26,payments,INFO,200,178,Request completed
+2026-12-01 10:24:27,auth,INFO,200,142,Request completed
+2026-12-01 10:24:31,auth,INFO,200,56,Request completed
+2026-12-01 10:25:00,payments,INFO,200,181,Request completed
+2026-12-01 10:25:43,payments,ERROR,504,3709,DB connection timeout after 5014ms host 10.0.2.145
+2026-12-01 10:26:11,payments,ERROR,504,6227,DB connection timeout after 4457ms host 10.0.7.86
+2026-12-01 10:26:27,payments,INFO,200,294,Request completed
+2026-12-01 10:26:36,auth,INFO,200,90,Request completed
+2026-12-01 10:26:37,auth,WARN,429,82,Slow response
+2026-12-01 10:26:47,payments,INFO,200,262,Request completed
+2026-12-01 10:27:00,payments,ERROR,504,6262,DB connection timeout after 3836ms host 10.0.9.2
+2026-12-01 10:29:57,payments,INFO,200,300,Request completed
+2026-12-01 10:31:03,payments,INFO,200,131,Request completed
+2026-12-01 10:32:18,auth,WARN,429,291,Slow response
+2026-12-01 10:33:46,auth,INFO,200,204,Request completed
+2026-12-01 10:35:39,search,INFO,200,203,Request completed
+2026-12-01 10:36:08,payments,WARN,429,169,Slow response
+2026-12-01 10:37:36,auth,INFO,200,129,Request completed
+2026-12-01 10:38:23,payments,INFO,200,389,Request completed
+2026-12-01 10:38:49,search,INFO,200,316,Request completed
+2026-12-01 10:38:52,search,INFO,200,41,Request completed
+2026-12-01 10:40:48,payments,INFO,200,134,Request completed
+2026-12-01 10:41:10,auth,INFO,200,151,Request completed
+2026-12-01 10:42:48,auth,INFO,200,226,Request completed
+2026-12-01 10:44:14,auth,INFO,200,379,Request completed
+2026-12-01 10:46:33,auth,WARN,429,167,Slow response
+2026-12-01 10:47:30,search,INFO,200,208,Request completed
+2026-12-01 10:49:28,payments,INFO,200,331,Request completed
+2026-12-01 10:50:23,auth,ERROR,500,206,Unhandled exception in request handler
+2026-12-01 10:50:24,search,INFO,200,105,Request completed
+2026-12-01 10:51:19,auth,INFO,200,384,Request completed
+2026-12-01 10:52:30,search,INFO,200,253,Request completed
+2026-12-01 10:54:22,payments,INFO,200,302,Request completed
+2026-12-01 10:54:43,payments,INFO,200,230,Request completed
+2026-12-01 10:56:30,search,INFO,200,174,Request completed
+2026-12-01 10:56:33,auth,INFO,200,195,Request completed
+2026-12-01 10:57:19,payments,INFO,200,281,Request completed
+2026-12-01 10:57:29,auth,INFO,200,120,Request completed
+2026-12-01 10:58:07,payments,INFO,200,121,Request completed
+2026-12-01 10:59:28,payments,INFO,200,295,Request completed
+2026-12-01 10:59:39,auth,ERROR,500,207,Unhandled exception in request handler
+2026-12-01 10:59:45,payments,INFO,200,228,Request completed
+2026-12-01 11:00:15,payments,WARN,429,223,Slow response
+2026-12-01 11:00:35,payments,INFO,200,309,Request completed
+2026-12-01 11:00:54,auth,INFO,200,135,Request completed
+2026-12-01 11:02:46,search,INFO,200,189,Request completed
+2026-12-01 11:03:37,search,INFO,200,114,Request completed
+2026-12-01 11:05:05,auth,INFO,200,170,Request completed
+2026-12-01 11:05:22,search,ERROR,500,308,Unhandled exception in request handler
+2026-12-01 11:05:42,search,INFO,200,40,Request completed
+2026-12-01 11:05:53,search,INFO,200,109,Request completed
+2026-12-01 11:06:34,search,INFO,200,298,Request completed
+2026-12-01 11:07:10,auth,INFO,200,227,Request completed
+2026-12-01 11:07:36,auth,INFO,200,239,Request completed
+2026-12-01 11:08:02,payments,INFO,200,289,Request completed
+2026-12-01 11:08:38,payments,WARN,429,384,Slow response
+2026-12-01 11:09:12,payments,INFO,200,98,Request completed
+2026-12-01 11:09:54,payments,INFO,200,45,Request completed
+2026-12-01 11:10:34,search,INFO,200,350,Request completed
+2026-12-01 11:11:47,search,INFO,200,275,Request completed
+2026-12-01 11:12:22,search,INFO,200,159,Request completed
+2026-12-01 11:13:12,payments,INFO,200,234,Request completed
+2026-12-01 11:14:01,search,INFO,200,203,Request completed
+2026-12-01 11:14:07,payments,INFO,200,215,Request completed
+2026-12-01 11:15:11,search,INFO,200,141,Request completed
+2026-12-01 11:15:23,auth,INFO,200,131,Request completed
+2026-12-01 11:19:37,auth,INFO,200,319,Request completed
+2026-12-01 11:19:48,search,INFO,200,198,Request completed
+2026-12-01 11:22:37,payments,ERROR,500,328,Unhandled exception in request handler
+2026-12-01 11:23:06,search,WARN,429,380,Slow response
+2026-12-01 11:23:17,search,INFO,200,315,Request completed
+2026-12-01 11:23:30,payments,WARN,429,92,Slow response
+2026-12-01 11:24:09,auth,WARN,429,202,Slow response
+2026-12-01 11:24:33,search,INFO,200,52,Request completed
+2026-12-01 11:24:53,payments,INFO,200,377,Request completed
+2026-12-01 11:26:23,payments,INFO,200,48,Request completed
+2026-12-01 11:27:23,payments,INFO,200,138,Request completed
+2026-12-01 11:27:32,auth,ERROR,500,271,Unhandled exception in request handler
+2026-12-01 11:27:40,search,INFO,200,91,Request completed
+2026-12-01 11:27:52,auth,INFO,200,336,Request completed
+2026-12-01 11:28:54,payments,INFO,200,393,Request completed
+2026-12-01 11:28:54,payments,INFO,200,166,Request completed
+2026-12-01 11:29:28,payments,INFO,200,126,Request completed
+2026-12-01 11:31:41,search,INFO,200,111,Request completed
+2026-12-01 11:32:48,payments,INFO,200,149,Request completed
+2026-12-01 11:32:49,search,INFO,200,282,Request completed
+2026-12-01 11:33:09,payments,INFO,200,159,Request completed
+2026-12-01 11:34:15,search,INFO,200,320,Request completed
+2026-12-01 11:34:55,search,INFO,200,300,Request completed
+2026-12-01 11:35:01,search,INFO,200,190,Request completed
+2026-12-01 11:35:44,payments,INFO,200,214,Request completed
+2026-12-01 11:36:05,auth,INFO,200,396,Request completed
+2026-12-01 11:37:06,payments,INFO,200,136,Request completed
+2026-12-01 11:37:10,search,ERROR,500,301,Unhandled exception in request handler
+2026-12-01 11:42:32,search,INFO,200,204,Request completed
+2026-12-01 11:42:35,payments,INFO,200,367,Request completed
+2026-12-01 11:42:52,payments,INFO,200,281,Request completed
+2026-12-01 11:46:14,search,INFO,200,94,Request completed
+2026-12-01 11:49:43,payments,INFO,200,43,Request completed
+2026-12-01 11:50:21,search,WARN,429,202,Slow response
+2026-12-01 11:50:58,payments,WARN,429,170,Slow response
+2026-12-01 11:51:36,auth,INFO,200,71,Request completed
+2026-12-01 11:51:39,payments,INFO,200,357,Request completed
+2026-12-01 11:52:14,auth,INFO,200,189,Request completed
+2026-12-01 11:52:57,search,INFO,200,131,Request completed
+2026-12-01 11:54:57,search,INFO,200,124,Request completed
+2026-12-01 11:55:25,payments,INFO,200,46,Request completed
+2026-12-01 11:56:23,auth,INFO,200,150,Request completed
+2026-12-01 11:57:13,auth,INFO,200,358,Request completed
+2026-12-01 11:58:18,search,INFO,200,115,Request completed
+2026-12-01 11:59:28,auth,INFO,200,232,Request completed
+2026-12-01 11:59:36,auth,WARN,429,215,Slow response
+2026-12-01 12:00:02,auth,ERROR,401,320,Token validation failed for user test.user@example.com
+2026-12-01 12:00:40,auth,ERROR,401,830,Token validation failed for user test.user@example.com
+2026-12-01 12:00:42,search,INFO,200,391,Request completed
+2026-12-01 12:00:58,auth,INFO,200,266,Request completed
+2026-12-01 12:01:23,auth,ERROR,401,464,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:01:38,auth,ERROR,401,483,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:01:47,auth,ERROR,401,600,Token validation failed for user test.user@example.com
+2026-12-01 12:03:00,auth,ERROR,401,204,Token validation failed for user test.user@example.com
+2026-12-01 12:03:31,payments,INFO,200,229,Request completed
+2026-12-01 12:03:55,auth,ERROR,401,655,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:03:59,auth,ERROR,401,357,Token validation failed for user test.user@example.com
+2026-12-01 12:04:25,auth,ERROR,401,437,Token validation failed for user test.user@example.com
+2026-12-01 12:04:56,search,WARN,429,363,Slow response
+2026-12-01 12:05:03,auth,ERROR,401,553,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:05:42,auth,ERROR,401,244,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:05:52,payments,INFO,200,202,Request completed
+2026-12-01 12:06:19,auth,ERROR,401,325,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:06:31,search,INFO,200,318,Request completed
+2026-12-01 12:07:59,auth,ERROR,401,872,Token validation failed for user test.user@example.com
+2026-12-01 12:08:02,payments,INFO,200,73,Request completed
+2026-12-01 12:08:11,search,INFO,200,47,Request completed
+2026-12-01 12:08:12,search,INFO,200,170,Request completed
+2026-12-01 12:08:37,search,INFO,200,68,Request completed
+2026-12-01 12:08:45,auth,WARN,429,255,Slow response
+2026-12-01 12:08:48,auth,INFO,200,164,Request completed
+2026-12-01 12:08:51,auth,ERROR,401,416,Token validation failed for user test.user@example.com
+2026-12-01 12:09:07,auth,ERROR,401,704,Token validation failed for user test.user@example.com
+2026-12-01 12:09:08,search,INFO,200,324,Request completed
+2026-12-01 12:09:12,auth,ERROR,401,287,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:09:24,auth,INFO,200,60,Request completed
+2026-12-01 12:09:29,payments,INFO,200,187,Request completed
+2026-12-01 12:09:38,auth,ERROR,401,623,Token validation failed for user test.user@example.com
+2026-12-01 12:09:49,auth,ERROR,401,353,Token validation failed for user test.user@example.com
+2026-12-01 12:10:02,payments,INFO,200,52,Request completed
+2026-12-01 12:10:16,payments,WARN,429,131,Slow response
+2026-12-01 12:10:39,auth,ERROR,401,228,Token validation failed for user test.user@example.com
+2026-12-01 12:10:52,auth,INFO,200,172,Request completed
+2026-12-01 12:10:58,auth,ERROR,401,704,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:11:03,search,INFO,200,280,Request completed
+2026-12-01 12:11:04,search,INFO,200,317,Request completed
+2026-12-01 12:11:20,auth,ERROR,401,420,Token validation failed for user test.user@example.com
+2026-12-01 12:11:43,search,INFO,200,264,Request completed
+2026-12-01 12:12:31,auth,ERROR,401,361,Token validation failed for user test.user@example.com
+2026-12-01 12:12:41,auth,ERROR,401,361,Token validation failed for user test.user@example.com
+2026-12-01 12:12:51,auth,ERROR,401,684,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:13:05,auth,ERROR,401,277,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:13:08,auth,ERROR,401,301,Token validation failed for user test.user@example.com
+2026-12-01 12:13:35,search,INFO,200,210,Request completed
+2026-12-01 12:13:37,auth,ERROR,401,453,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:13:56,auth,ERROR,401,888,Token validation failed for user test.user@example.com
+2026-12-01 12:14:27,search,INFO,200,124,Request completed
+2026-12-01 12:14:32,auth,ERROR,401,458,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:14:41,auth,ERROR,401,309,Upstream rejected api_key=sk-FAKE1234567890abcdef
+2026-12-01 12:15:34,payments,INFO,200,184,Request completed
+2026-12-01 12:15:37,auth,ERROR,500,156,Unhandled exception in request handler
+2026-12-01 12:18:12,auth,INFO,200,388,Request completed
+2026-12-01 12:18:25,payments,WARN,429,352,Slow response
+2026-12-01 12:19:55,auth,INFO,200,79,Request completed
+2026-12-01 12:20:13,auth,INFO,200,97,Request completed
+2026-12-01 12:20:28,auth,WARN,429,373,Slow response
+2026-12-01 12:23:23,search,INFO,200,130,Request completed
+2026-12-01 12:23:38,auth,WARN,429,119,Slow response
+2026-12-01 12:24:45,auth,INFO,200,211,Request completed
+2026-12-01 12:25:06,search,INFO,200,355,Request completed
+2026-12-01 12:25:24,search,INFO,200,322,Request completed
+2026-12-01 12:25:34,search,INFO,200,66,Request completed
+2026-12-01 12:26:29,auth,INFO,200,242,Request completed
+2026-12-01 12:27:31,search,INFO,200,78,Request completed
+2026-12-01 12:27:54,search,INFO,200,346,Request completed
+2026-12-01 12:29:14,search,INFO,200,366,Request completed
+2026-12-01 12:29:52,payments,INFO,200,184,Request completed
+2026-12-01 12:30:28,payments,ERROR,500,242,Unhandled exception in request handler
+2026-12-01 12:30:32,auth,INFO,200,250,Request completed
+2026-12-01 12:30:50,search,INFO,200,106,Request completed
+2026-12-01 12:30:58,auth,INFO,200,51,Request completed
+2026-12-01 12:33:41,auth,INFO,200,149,Request completed
+2026-12-01 12:34:03,auth,WARN,429,317,Slow response
+2026-12-01 12:34:34,auth,INFO,200,53,Request completed
+2026-12-01 12:34:55,auth,INFO,200,164,Request completed
+2026-12-01 12:35:51,auth,INFO,200,266,Request completed
+2026-12-01 12:35:54,auth,INFO,200,215,Request completed
+2026-12-01 12:36:31,payments,INFO,200,79,Request completed
+2026-12-01 12:37:07,search,INFO,200,365,Request completed
+2026-12-01 12:40:44,auth,INFO,200,307,Request completed
+2026-12-01 12:40:45,auth,INFO,200,89,Request completed
+2026-12-01 12:41:00,auth,WARN,429,183,Slow response
+2026-12-01 12:43:35,payments,INFO,200,270,Request completed
+2026-12-01 12:44:40,auth,INFO,200,208,Request completed
+2026-12-01 12:45:13,search,INFO,200,356,Request completed
+2026-12-01 12:45:22,search,INFO,200,247,Request completed
+2026-12-01 12:45:27,search,INFO,200,128,Request completed
+2026-12-01 12:46:01,auth,INFO,200,192,Request completed
+2026-12-01 12:47:07,payments,INFO,200,374,Request completed
+2026-12-01 12:47:53,payments,INFO,200,159,Request completed
+2026-12-01 12:49:55,search,INFO,200,84,Request completed
+2026-12-01 12:50:13,payments,INFO,200,319,Request completed
+2026-12-01 12:50:13,search,INFO,200,129,Request completed
+2026-12-01 12:50:22,payments,INFO,200,317,Request completed
+2026-12-01 12:50:51,auth,INFO,200,126,Request completed
+2026-12-01 12:51:57,auth,ERROR,500,342,Unhandled exception in request handler
+2026-12-01 12:53:20,payments,INFO,200,384,Request completed
+2026-12-01 12:56:40,payments,INFO,200,250,Request completed
+2026-12-01 12:56:56,payments,INFO,200,164,Request completed
+2026-12-01 12:56:56,payments,INFO,200,226,Request completed
+2026-12-01 12:58:22,auth,INFO,200,346,Request completed
+2026-12-01 12:59:35,auth,INFO,200,241,Request completed
+2026-12-01 13:01:21,auth,INFO,200,209,Request completed
+2026-12-01 13:01:27,auth,INFO,200,353,Request completed
+2026-12-01 13:01:37,payments,INFO,200,294,Request completed
+2026-12-01 13:03:54,payments,INFO,200,217,Request completed
+2026-12-01 13:04:49,search,INFO,200,395,Request completed
+2026-12-01 13:04:51,payments,INFO,200,85,Request completed
+2026-12-01 13:08:02,auth,INFO,200,125,Request completed
+2026-12-01 13:08:23,auth,INFO,200,284,Request completed
+2026-12-01 13:08:38,auth,INFO,200,126,Request completed
+2026-12-01 13:08:39,auth,INFO,200,284,Request completed
+2026-12-01 13:09:08,search,INFO,200,162,Request completed
+2026-12-01 13:10:35,payments,INFO,200,74,Request completed
+2026-12-01 13:10:42,auth,INFO,200,167,Request completed
+2026-12-01 13:11:50,search,INFO,200,378,Request completed
+2026-12-01 13:16:09,payments,WARN,429,362,Slow response
+2026-12-01 13:16:29,auth,INFO,200,49,Request completed
+2026-12-01 13:19:19,payments,INFO,200,141,Request completed
+2026-12-01 13:19:39,auth,INFO,200,226,Request completed
+2026-12-01 13:20:24,payments,INFO,200,70,Request completed
+2026-12-01 13:20:52,search,INFO,200,141,Request completed
+2026-12-01 13:24:47,payments,INFO,200,254,Request completed
+2026-12-01 13:24:55,auth,INFO,200,383,Request completed
+2026-12-01 13:25:30,auth,INFO,200,91,Request completed
+2026-12-01 13:25:51,auth,INFO,200,87,Request completed
+2026-12-01 13:26:23,search,INFO,200,265,Request completed
+2026-12-01 13:26:53,payments,WARN,429,70,Slow response
+2026-12-01 13:28:08,auth,INFO,200,149,Request completed
+2026-12-01 13:28:50,payments,INFO,200,304,Request completed
+2026-12-01 13:29:03,search,INFO,200,67,Request completed
+2026-12-01 13:29:42,auth,WARN,429,121,Slow response
+2026-12-01 13:29:47,search,ERROR,500,260,Unhandled exception in request handler
+2026-12-01 13:34:03,payments,INFO,200,389,Request completed
+2026-12-01 13:34:25,payments,INFO,200,317,Request completed
+2026-12-01 13:36:03,payments,INFO,200,136,Request completed
+2026-12-01 13:36:59,payments,INFO,200,328,Request completed
+2026-12-01 13:39:44,payments,INFO,200,350,Request completed
+2026-12-01 13:40:08,auth,WARN,429,230,Slow response
+2026-12-01 13:41:34,payments,INFO,200,156,Request completed
+2026-12-01 13:43:09,auth,INFO,200,259,Request completed
+2026-12-01 13:43:54,payments,INFO,200,151,Request completed
+2026-12-01 13:44:10,search,INFO,200,157,Request completed
+2026-12-01 13:46:25,payments,INFO,200,236,Request completed
+2026-12-01 13:47:01,auth,INFO,200,323,Request completed
+2026-12-01 13:49:18,auth,WARN,429,189,Slow response
+2026-12-01 13:50:40,auth,INFO,200,219,Request completed
+2026-12-01 13:50:57,payments,INFO,200,400,Request completed
+2026-12-01 13:51:27,search,INFO,200,123,Request completed
+2026-12-01 13:52:30,payments,INFO,200,166,Request completed
+2026-12-01 13:52:49,payments,INFO,200,153,Request completed
+2026-12-01 13:55:37,auth,INFO,200,284,Request completed
+2026-12-01 13:55:42,auth,INFO,200,300,Request completed
+2026-12-01 13:55:54,payments,WARN,429,92,Slow response
+2026-12-01 13:56:02,payments,INFO,200,272,Request completed
+2026-12-01 13:56:26,auth,INFO,200,283,Request completed
+2026-12-01 13:56:51,auth,INFO,200,276,Request completed
+2026-12-01 13:57:41,search,INFO,200,336,Request completed
+2026-12-01 13:57:46,search,INFO,200,248,Request completed
+2026-12-01 13:59:01,search,INFO,200,315,Request completed
+2026-12-01 13:59:29,search,INFO,200,147,Request completed
