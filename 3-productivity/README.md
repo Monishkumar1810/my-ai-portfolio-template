@@ -1,5 +1,5 @@
 # 3-productivity
-Dear [HR Name / Hiring Manager],
+Dear Ms.Priya Sharma,
 
 My name is Monish Kumar S, and I am a fresher seeking an entry-level opportunity at AB InfoTech. My interests are in networking, cybersecurity, and AI/ML.
 
